@@ -39,3 +39,5 @@ logs/
 
 #others
 app/.ipynb_checkpoints
+app/.ipynb_checkpoints/message-checkpoint.py
+calculs.md
